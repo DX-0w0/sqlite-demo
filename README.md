@@ -4,6 +4,12 @@ brew install sqlite
 sqlite3 --version
 ```
 
+## Run 
+```
+node index.js
+sqlite3 mydb.sqlite
+```
+
 ## 🔹 Basic commands (dot-commands start with a . and don’t need ;)
 ```
 .help → Show all available commands.
